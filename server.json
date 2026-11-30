@@ -3,9 +3,9 @@
   "name": "net.hormouz/mcp",
   "title": "Hormouz",
   "description": "Read your Hormouz (unified AI API) balance, keys and usage. Read-only, cannot spend.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "repository": {
-    "url": "https://github.com/MoriStyle/hormouz-mcp",
+    "url": "https://github.com/hormouz/hormouz-mcp",
     "source": "github"
   },
   "websiteUrl": "https://docs.hormouz.net/guides/mcp",
